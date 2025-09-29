@@ -18,7 +18,7 @@ export default class PublicacionBlog extends BaseModel {
   @column()
   declare titulo: string
 
-   @column()
+  @column()
   declare fecha_actividad: Date
 
   @column()

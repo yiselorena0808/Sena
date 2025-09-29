@@ -2,15 +2,15 @@ import { DateTime } from 'luxon'
 import { BaseModel, belongsTo, column } from '@adonisjs/lucid/orm'
 import Usuario from './usuario.js'
 import Empresa from './empresa.js'
-import type {BelongsTo} from '@adonisjs/lucid/types/relations'
+import type { BelongsTo } from '@adonisjs/lucid/types/relations'
 
 export default class ActividadLudica extends BaseModel {
-   public static table = 'actividades_ludicas'
+  public static table = 'actividades_ludicas'
   @column({ isPrimary: true })
   declare id: number
 
   @column()
-  declare id_usuario:number
+  declare id_usuario: number
 
   @column()
   declare nombre_usuario: string

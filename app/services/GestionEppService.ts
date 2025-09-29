@@ -22,7 +22,7 @@ export default class GestionEppService {
   async listarGestiones(id_empresa: number) {
     try {
       const gestiones = await GestionEpp.query()
-        .where("id_empresa", id_empresa) // ✅ filtrado por empresa del token
+        .where( "id_empresa" , id_empresa)
         .orderBy("fecha_creacion", "desc")
       return gestiones
     } catch (error: any) {

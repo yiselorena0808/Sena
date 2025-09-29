@@ -69,7 +69,7 @@ export default class Usuario extends BaseModel {
 
   static accessTokens = DbAccessTokensProvider.forModel(Usuario)
 
-   public async beforeSave() {
+  public async beforeSave() {
     if (this.$dirty.contrasena) {
       this.contrasena = await hash.make(this.contrasena)
     }

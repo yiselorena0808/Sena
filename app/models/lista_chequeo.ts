@@ -2,14 +2,14 @@ import { DateTime } from 'luxon'
 import { BaseModel, belongsTo, column } from '@adonisjs/lucid/orm'
 import Usuario from './usuario.js'
 import Empresa from './empresa.js'
-import type {BelongsTo} from '@adonisjs/lucid/types/relations'
+import type { BelongsTo } from '@adonisjs/lucid/types/relations'
 
 export default class ListaChequeo extends BaseModel {
   @column({ isPrimary: true })
   declare id: number
 
   @column()
-  declare id_usuario:number
+  declare id_usuario: number
 
   @column()
   declare usuario_nombre: string

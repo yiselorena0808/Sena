@@ -12,10 +12,10 @@ export default class Empresa extends BaseModel {
   declare direccion: string
 
   @column()
-  declare nit:string
+  declare nit: string
 
   @column()
-  declare estado:boolean
+  declare estado: boolean
 
   @column()
   declare esquema: string | null
